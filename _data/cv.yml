@@ -13,7 +13,7 @@
 - title: Research Areas
   type: list
   contents:
-    - 'Computational materials science focused at the dynamic behavior of complex materials, such as ion migration and lattice vibrations, through a collection of reactive and machine-learning force fields with accuracies approaching quantum mechanical calculations.' 
+    - 'Materials simulations and theory focused on understanding the dynamics of solid-state systems, with a particular focus on light-matter interactions, phonon-phonon coupling, and chiral phonons.' 
 
 - title: Academic Career
   type: plain_time_table
@@ -22,7 +22,7 @@
       institution: ETH, Zürich, Switzerland
       year: 2025-Now
       description:
-        - '<u>Topic:</u> Chiral phonons in quantum paraelectrics'
+        - '<u>Topics:</u> Laser-driven material dynamics, chiral phonons, and spin-phonon coupling'
         - '<u>Advisor:</u> <a href="https://theory.mat.ethz.ch/people/person-detail.MTc3MjY0.TGlzdC8yNDIzLDExMDc5MzA0OTc=.html">Nicola Spaldin</a>'
         - 'Awarded an <b>NWO Rubicon Fellowship</b>'
 
@@ -92,6 +92,8 @@
         - 'Journal of Chemical Physics'
         - 'Journal of Physical Chemistry C'
         - 'Physical Chemistry Chemical Physics'
+        - 'Nano Letters'
+        - 'Physical Review B'
 
 - title: Honors and Awards
   type: time_table

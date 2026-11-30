@@ -2,10 +2,29 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: classes, workshops, and teaching materials
+description: supervision, courses, and workshops
 nav: true
 nav_order: 3
 ---
+
+<h3 class="mt-4">Student research projects</h3>
+
+<div class="card mt-3">
+  <div class="p-3">
+    <div class="row">
+      <div class="col-sm-10">
+        <h5 class="font-weight-bold">Student supervision</h5>
+      </div>
+      <div class="col-sm-2 text-left text-sm-right">
+      </div>
+    </div>
+    <h6 class="font-italic mt-2 mt-sm-0">2021-Now</h6>
+    <ul class="card-text font-weight-light list-group list-group-flush">
+      <li class="list-group-item"><b>Bachelor students</b> (2) with projects exploring structural chirality in 2D perovskites and polarization in ferroelectric materials</li>
+      <li class="list-group-item"><b>Master students</b> (6) with projects covering ion migration, surface and grain boundary stability, crystallization of halide perovskites, and chiral surface phonons</li>
+    </ul>
+  </div>
+</div>
 
 <h3 class="mt-4">ETH Zürich</h3>
 
@@ -21,10 +40,11 @@ nav_order: 3
         </span>
       </div>
     </div>
-    <h6 class="font-italic mt-2 mt-sm-0">2025: Teaching Assistant</h6>
+    <h6 class="font-italic mt-2 mt-sm-0">2025-2026: Teaching Assistant</h6>
     <ul class="card-text font-weight-light list-group list-group-flush">
       <li class="list-group-item">Bachelor-level project based course</li>
-      <li class="list-group-item">- Supervision of students during a materials modeling project using molecular dynamics simulations</li>
+      <li class="list-group-item">- Supervision of student project using machine‑learning force fields to study the dynamics of ferroelectrics</li>
+      <li class="list-group-item">- Supervision of student project using machine‑learning force fields to determine melting temperatures of materials</li>
       <li class="list-group-item">- Grading and judging of student presentations and reports</li>    
     </ul>
   </div>
