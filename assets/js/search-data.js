@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "classes, workshops, and teaching materials",
+          description: "supervision, courses, and workshops",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
@@ -71,6 +71,12 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-today-a-collaboration-on-blue-perovskite-leds-got-accepted-for-publication-the-work-focuses-on-perovskite-based-leds-with-a-high-efficiency-and-you-can-read-more-about-it-in-nature",
           title: 'Today a collaboration on blue perovskite LEDs (🔵💡) got accepted for publication. The...',
+          description: "",
+          section: "News",},{id: "news-what-about-the-surface-of-materials-our-work-explaining-that-chiral-phonons-naturally-occur-at-the-surface-of-all-materials-just-got-accepted-for-publication-in-physical-review-letters-as-an-editors-suggestion",
+          title: 'What about the surface of materials? Our work explaining that chiral phonons naturally...',
+          description: "",
+          section: "News",},{id: "news-in-a-new-preprint-we-introduce-a-method-for-studying-laser-driven-material-dynamics-with-molecular-dynamics-simulations-if-you-are-interested-in-this-methodology-read-about-it-on-arxiv",
+          title: 'In a new preprint we introduce a method for studying laser-driven (🔦) material...',
           description: "",
           section: "News",},{
       id: 'light-theme',
